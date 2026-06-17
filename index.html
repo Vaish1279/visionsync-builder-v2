@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VisionSync Royal Builder</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="royalstyle.css">
+
+</head>
+<body>
+
+<!-- TOPBAR -->
+
+<header class="topbar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            VS
+        </div>
+
+        <div>
+            <h2>VisionSync Royal</h2>
+            <p>Frontend Design Builder</p>
+        </div>
+
+    </div>
+
+    <div class="theme-picker">
+
+        <div class="theme-circle blue"
+        onclick="changeTheme('blue')"></div>
+
+        <div class="theme-circle purple"
+        onclick="changeTheme('purple')"></div>
+
+        <div class="theme-circle green"
+        onclick="changeTheme('green')"></div>
+
+        <div class="theme-circle orange"
+        onclick="changeTheme('orange')"></div>
+
+        <div class="theme-circle dark"
+        onclick="changeTheme('dark')"></div>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero-heading">
+
+    <span class="badge">
+        👑 VisionSync Builder V2
+    </span>
+
+    <h1>
+        Build Beautiful & Consistent UI Faster
+    </h1>
+
+    <p>
+        Create responsive layouts, preview instantly,
+        and generate reusable frontend structures.
+    </p>
+
+</section>
+
+<!-- MAIN -->
+
+<div class="main-layout">
+
+    <!-- LEFT PANEL -->
+
+    <aside class="left-panel">
+
+        <div class="panel">
+
+            <h3>
+                🖥 Devices
+            </h3>
+
+            <button onclick="changeDevice('desktop')">
+                Desktop View
+            </button>
+
+            <button onclick="changeDevice('android')">
+                Android View
+            </button>
+
+            <button onclick="changeDevice('iphone')">
+                iPhone View
+            </button>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>
+                📄 Pages
+            </h3>
+
+            <button onclick="switchPage('home')">
+                Home Page
+            </button>
+
+            <button onclick="switchPage('about')">
+                About Page
+            </button>
+
+            <button onclick="switchPage('contact')">
+                Contact Page
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- CENTER -->
+
+    <main class="center-panel">
+
+        <div
+        id="previewFrame"
+        class="preview desktop">
+
+            <nav class="preview-nav">
+
+                <span id="logoText">
+                    VisionSync
+                </span>
+
+            </nav>
+
+            <section class="preview-hero">
+
+                <h1 id="heroText">
+
+                    Build Consistent Websites
+
+                </h1>
+
+                <p id="heroSub">
+
+                    Preview layouts,
+                    test responsiveness,
+                    and generate reusable structures.
+
+                </p>
+
+                <button>
+
+                    Get Started
+
+                </button>
+
+            </section>
+
+            <section class="preview-cards">
+
+                <div class="card">
+
+                    🎨 Theme System
+
+                </div>
+
+                <div class="card">
+
+                    📱 Device Preview
+
+                </div>
+
+                <div class="card">
+
+                    ⚡ Code Generator
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- CODE -->
+
+        <section class="code-section">
+
+            <div class="code-top">
+
+                <h3>
+                    Generated Code
+                </h3>
+
+                <button onclick="copyCode()">
+                    Copy
+                </button>
+
+            </div>
+
+            <pre id="generatedCode"></pre>
+
+        </section>
+
+    </main>
+
+    <!-- RIGHT PANEL -->
+
+    <aside class="right-panel">
+
+        <h3>
+            ⚙ Live Editor
+        </h3>
+
+        <input
+        type="text"
+        id="websiteName"
+        placeholder="Website Name">
+
+        <input
+        type="text"
+        id="heroHeading"
+        placeholder="Hero Heading">
+
+        <button
+        class="update-btn"
+        onclick="applyChanges()">
+
+            Update Preview
+
+        </button>
+
+        <div class="info-box">
+
+            <h4>
+                Features
+            </h4>
+
+            <ul>
+
+                <li>Responsive Preview</li>
+
+                <li>Theme Switching</li>
+
+                <li>Page Simulation</li>
+
+                <li>Code Generation</li>
+
+                <li>Frontend Consistency</li>
+
+            </ul>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="royalscript.js"></script>
+
+</body>
+</html>
